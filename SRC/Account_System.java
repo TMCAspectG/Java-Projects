@@ -13,24 +13,34 @@ public class Account_System {
             String password = "";
             String passwood = "";
 
-            System.out.println("Welcome To The Portal! ");
-            System.out.println("");
-            System.out.println("Pls Create An Account To Get Started ");
+            System.out.println("=================================");
+            System.out.println("     Welcome To The Portal! ");
+            System.out.println("==================================");
+            System.out.println();
+            System.out.println(" [Pls Create An Account To Get Started] ");
+            System.out.println();
 
-            while (user) {
+            while (user) { // Start of the "user" loop
+            System.out.println("---------------------------------");
             System.out.print("Enter Your Desired Account Name: ");
             username = sc.nextLine(); // Stores the user input in "username"
+            System.out.println("---------------------------------");
             System.out.println("");
 
             if (username.length() <= 8) {
                 break;
             } else {
+                System.out.println("............................................");
                 System.out.println("The Maximum is only 8 Characters Pls Try Again");
+                System.out.println("...........................................");
             }
-        }
-            while (pas) {
+        } // End of "user" loop
+
+            while (pas) { // Start of the "pas" loop
+            System.out.println("---------------------------------");
             System.out.print("Enter Your Desired Password: ");
             password = sc.nextLine(); // Stores the user input in "password"
+            System.out.println("---------------------------------");
             passwood = password; // Assign the entered password to passwood
 
             if (passwood.length() > 5 && passwood.length() <= 8) { // If statement for checking if the password length is between 6 and 8 characters
@@ -40,7 +50,7 @@ public class Account_System {
                 System.out.println("Password Should be Only Around 8 Characters");
                 System.out.println("Please Try Again");
             }
-        }
+        } // End of "pas" loop
 
             System.out.println("");
             System.out.println("You have succesfully Created your Account! ");
